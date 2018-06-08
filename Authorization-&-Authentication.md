@@ -2,3 +2,5 @@
 
 * [IdentityServer4 Ldap Extension (OpenLdap or ActiveDirectory)](https://github.com/Nordes/IdentityServer4.LdapExtension)
 * [The administration of the IdentityServer4 and Asp.Net Core Identity](https://github.com/skoruba/IdentityServer4.Admin)
+* [An IdentityServer4 Example of an OAuth 2.0 Authorization Code Flow (Grant)](https://github.com/bayardw/IdentityServer4.Authorization.Code)
+  * <https://stackoverflow.com/questions/37309986/identity-server-4-authorization-code-flow-example>
