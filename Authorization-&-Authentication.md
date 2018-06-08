@@ -8,3 +8,7 @@
   * <https://stackoverflow.com/questions/37309986/identity-server-4-authorization-code-flow-example>
 * [An example project with multi tenant hosted Identityserver4](https://github.com/khelben/IdsvrMultiTenantExample)
 * [Exploring Angular (4+) with ASP.NET Core, Entity Framework Core and IdentityServer4](https://github.com/elanderson/Angular-Core-IdentityServer)
+
+**OpenID Connect**
+
+* [C#/NetStandard OpenID Connect Client Library for native Applications](https://github.com/IdentityModel/IdentityModel.OidcClient2)
