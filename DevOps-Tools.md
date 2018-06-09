@@ -1,6 +1,8 @@
 **DevOps Tools**
 
 * [Git Repository Monitor](https://github.com/spajus/gitmon)
+* [GitHub Notifications on your desktop](https://github.com/manosim/gitify)
+  * <https://www.gitify.io/>
 * [GitHub WebHook (ASP.Net Core)](https://github.com/Fazzani/AspnetCore.Webhook)
 * [基于 WebHook 进行自动化部署和运维，支持 Github / GitLab / Gogs / GitOsc](https://github.com/NetEaseGame/git-webhook)
   * <https://webhook.hust.cc/>
