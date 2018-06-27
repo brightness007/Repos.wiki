@@ -1,1 +1,2 @@
 * [Quartz.NET](https://github.com/quartznet/quartznet) - Job Scheduler for the .NET Platform
+* [QuartzNetWebConsole](https://github.com/weizhong1988/QuartzNetWebConsole), Embeddable web admin for the Quartz.NET scheduler.
