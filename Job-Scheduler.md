@@ -1,0 +1,1 @@
+* [Quartz.NET](https://github.com/quartznet/quartznet) - Job Scheduler for the .NET Platform
