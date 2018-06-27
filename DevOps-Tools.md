@@ -8,6 +8,7 @@
   * <https://webhook.hust.cc/>
 * [GoCD - Continuous Delivery server](https://github.com/gocd/gocd)
   * <https://www.gocd.org/>
+* [Strider-CD](https://github.com/Strider-CD/strider) - Open Source Continuous Integration & Deployment Server.
 * [Update GitHub Pages during VSTS build or release](https://github.com/JamesRandall/Vsts-GitHub-Pages-Publish)
 * [Bonobo Git Server for Windows (IIS)](https://github.com/jakubgarfield/Bonobo-Git-Server) ⭐️⭐️⭐️
 * [A Smart-HTTP Git server on IIS](https://github.com/yysun/Git-Web-Access)
